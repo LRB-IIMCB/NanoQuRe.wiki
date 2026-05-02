@@ -1,0 +1,1 @@
+Currently, NanoQuRe is not available on CRAN/Bioconductor - it needs to be installed with devtools.
