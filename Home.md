@@ -14,11 +14,12 @@ NanoQuRe is an R package for quality control of Oxford Nanopore sequencing data.
 * Designed for Nanopore sequencing data (Dorado basecaller)
 * Simple, single-function report generation
 
-##Quick navigation table
+## Quick navigation table
 
 | Page | Description |
 |---|---|
 | [Installation](Installation) | How to install NanoQuRe |
-| [Getting Started](Getting-Started) | Minimal working example |
-| [Functions](Functions) | Reference for all exported functions |
-| [Input Format](Input-Format) | Expected sequencing summary columns |
+| [Input Data Format](https://github.com/All-ice0/NanoQuRe/wiki/03.-Input-Data-Format) | Expected sequencing summary columns |
+| [Quick Start](https://github.com/All-ice0/NanoQuRe/wiki/04.-Quick-Start) | Minimal working example |
+| [Function Reference](https://github.com/All-ice0/NanoQuRe/wiki/05.-Function-Reference) | Reference for all exported functions |
+| [Generating a Report](https://github.com/All-ice0/NanoQuRe/wiki/06.-Generating-a-Report) | Workflow |
