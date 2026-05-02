@@ -13,3 +13,12 @@ NanoQuRe is an R package for quality control of Oxford Nanopore sequencing data.
 * Computes key QC metrics: N50, pass rate, mean Q-score, translocation speed
 * Designed for Nanopore sequencing data (Dorado basecaller)
 * Simple, single-function report generation
+
+##Quick navigation table
+
+| Page | Description |
+|---|---|
+| [Installation](Installation) | How to install NanoQuRe |
+| [Getting Started](Getting-Started) | Minimal working example |
+| [Functions](Functions) | Reference for all exported functions |
+| [Input Format](Input-Format) | Expected sequencing summary columns |
