@@ -19,7 +19,7 @@ NanoQuRe is an R package for quality control of Oxford Nanopore sequencing data.
 | Page | Description |
 |---|---|
 | [Installation](Installation) | How to install NanoQuRe |
-| [Input Data Format](https://github.com/All-ice0/NanoQuRe/wiki/03.-Input-Data-Format) | Expected sequencing summary columns |
-| [Quick Start](https://github.com/All-ice0/NanoQuRe/wiki/04.-Quick-Start) | Minimal working example |
-| [Function Reference](https://github.com/All-ice0/NanoQuRe/wiki/05.-Function-Reference) | Reference for all exported functions |
-| [Generating a Report](https://github.com/All-ice0/NanoQuRe/wiki/06.-Generating-a-Report) | Workflow |
+| [Input Data Format](Input-Data-Format) | Expected sequencing summary columns |
+| [Quick Start](Quick-Start) | Minimal working example |
+| [Function Reference](Function-Reference) | Reference for all exported functions |
+| [Generating a Report](Generating-a-Report) | Workflow |
